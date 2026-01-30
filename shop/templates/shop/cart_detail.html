@@ -1,0 +1,43 @@
+{% extends 'shop/base.html' %}
+
+{% block content %}
+<h2>Your Cart</h2>
+
+{% if cart_items %}
+<table class="table">
+    <thead>
+        <tr>
+            <th>Product</th>
+            <th>Quantity</th>
+            <th>Price</th>
+            <th>Remove</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for item in cart_items %}
+        <tr>
+            <td>{{ item.product.name }}</td>
+            <td>
+                <form method="post" action="{% url 'update_cart' item.id %}" style="display:inline;">
+                    {% csrf_token %}
+                    <button type="submit" name="action" value="decrease" class="btn btn-sm btn-secondary">-</button>
+                    {{ item.quantity }}
+                    <button type="submit" name="action" value="increase" class="btn btn-sm btn-secondary">+</button>
+                </form>
+            </td>
+            <td>{{ item.product.price|floatformat:2 }}TK</td>
+            <td>
+                <a href="{% url 'remove_from_cart' item.id %}" class="btn btn-danger btn-sm">Remove</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+<p><strong>Total: {{ total|floatformat:2 }}TK</strong></p>
+<a href="{% url 'checkout' %}" class="btn btn-primary">Checkout</a>
+{% else %}
+<p>Your cart is empty.</p>
+{% endif %}
+
+{% endblock %}

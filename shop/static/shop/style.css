@@ -1,0 +1,267 @@
+/* ======================== */
+/* Base Styles & Fonts      */
+/* ======================== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f7f8fa;
+    color: #333;
+    margin: 0;
+    padding-bottom: 100px;
+    height: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+}
+
+/* ======================== */
+/* Navbar                   */
+/* ======================== */
+.navbar {
+    background-color: #1f2937; /* dark blue/gray */
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.navbar a {
+    color: white;
+    margin: 0 10px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.navbar .dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.navbar .dropdown .dropbtn {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 8px 12px;
+}
+
+.navbar .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #1f2937;
+    min-width: 160px;
+    z-index: 1000;
+    border-radius: 8px;
+    top: 100%;
+    left: 0;
+}
+
+.navbar .dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.navbar .dropdown-content a {
+    color: white;
+    padding: 10px 15px;
+    display: block;
+    text-decoration: none;
+}
+
+.navbar .dropdown-content a:hover {
+    background-color: #2563eb;
+}
+
+
+
+/* ======================== */
+/* Buttons                  */
+/* ======================== */
+.btn {
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: #2563eb; /* blue */
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #1e40af;
+}
+
+.btn-success {
+    background-color: #16a34a; /* green */
+    color: white;
+}
+
+.btn-success:hover {
+    background-color: #166534;
+}
+
+.btn-danger {
+    background-color: #dc2626; /* red */
+    color: white;
+}
+
+.btn-danger:hover {
+    background-color: #b91c1c;
+}
+
+/* ======================== */
+/* Cards / Product Display  */
+/* ======================== */
+.card {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 15px;
+}
+
+.card-title {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.card-text {
+    font-size: 16px;
+    color: #555;
+}
+
+/* ======================== */
+/* Forms                    */
+/* ======================== */
+input[type="text"], input[type="password"], input[type="number"], input[type="file"], select, textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+/* ======================== */
+/* Tables / Cart Items      */
+/* ======================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th, td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: #2563eb;
+    color: white;
+    font-weight: 600;
+}
+
+tr:hover {
+    background-color: #f1f5f9;
+}
+
+/* ======================== */
+/* Search Bar               */
+/* ======================== */
+.search-bar {
+    display: flex;
+    max-width: 500px;
+    margin-bottom: 20px;
+}
+
+.search-bar input {
+    flex: 1;
+    border-radius: 8px 0 0 8px;
+    border: 1px solid #ccc;
+}
+
+.search-bar button {
+    border-radius: 0 8px 8px 0;
+    
+    
+
+}
+
+/* ======================== */
+/* Admin Dashboard Cards    */
+/* ======================== */
+.admin-card {
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.admin-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.admin-card h3 {
+    margin-top: 0;
+    font-size: 20px;
+}
+
+/* ======================== */
+/* Footer                   */
+/* ======================== */
+/* footer {
+    text-align: center;
+    padding: 15px 0;
+    background-color: #1f2937;
+    color: white;
+    margin-top: 1000px;
+    font-size: 14px;
+    
+} */
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #1f2937;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+

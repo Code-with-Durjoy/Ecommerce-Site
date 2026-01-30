@@ -1,0 +1,33 @@
+{% extends 'shop/base.html' %}
+
+{% block title %}Admin Dashboard{% endblock %}
+
+{% block content %}
+<h1>Admin Dashboard</h1>
+<p>Welcome, {{ request.user.username }}!</p>
+
+<div style="margin-top:20px;">
+    <a href="{% url 'add_category' %}">➕ Add Category</a> |
+    <a href="{% url 'add_product' %}">➕ Add Product</a> |
+    <a href="{% url 'product_list' %}">📦 View Products</a> |
+    
+</div>
+
+<h2 style="margin-top:30px;">Existing Categories</h2>
+<ul>
+    {% for category in categories %}
+        <li>{{ category.name }}</li>
+    {% empty %}
+        <li>No categories yet.</li>
+    {% endfor %}
+</ul>
+
+<h2 style="margin-top:20px;">Existing Products</h2>
+<ul>
+    {% for product in products %}
+        <li>{{ product.name }} - ${{ product.price }}</li>
+    {% empty %}
+        <li>No products yet.</li>
+    {% endfor %}
+</ul>
+{% endblock %}
